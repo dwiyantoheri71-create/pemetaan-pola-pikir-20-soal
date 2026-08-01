@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Pemetaan Profil Pola Pikir</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    h2 { color: #2c3e50; }
+    table { border-collapse: collapse; width: 100%; margin-bottom: 20px; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: center; }
+    th { background-color: #f4f4f4; }
+    .result { font-weight: bold; font-size: 18px; color: #27ae60; }
+  </style>
+</head>
+<body>
+  <h2>Pemetaan Profil Pola Pikir</h2>
+  <form id="mindsetForm">
+    <table>
+      <tr>
+        <th>No.</th>
+        <th>Pernyataan</th>
+        <th>Sangat Setuju</th>
+        <th>Setuju</th>
+        <th>Tidak Setuju</th>
+        <th>Sangat Tidak Setuju</th>
+      </tr>
+      <!-- Soal 1 -->
+      <tr>
+        <td>1</td>
+        <td>Kemampuan Anda adalah sesuatu yang sangat mendasar yang tidak banyak dapat Anda ubah lagi.</td>
+        <td><input type="radio" name="q1" value="0"></td>
+        <td><input type="radio" name="q1" value="1"></td>
+        <td><input type="radio" name="q1" value="2"></td>
+        <td><input type="radio" name="q1" value="3"></td>
+      </tr>
+      <!-- Soal 2 -->
+      <tr>
+        <td>2</td>
+        <td>Tidak peduli seberapapun tingkat kemampuan Anda saat ini, Anda bisa mengubahnya walaupun sedikit.</td>
+        <td><input type="radio" name="q2" value="3"></td>
+        <td><input type="radio" name="q2" value="2"></td>
+        <td><input type="radio" name="q2" value="1"></td>
+        <td><input type="radio" name="q2" value="0"></td>
+      </tr>
+      <!-- Soal 3 -->
+      <tr>
+        <td>3</td>
+        <td>Anda akan selalu dapat mengubah kemampuan Anda.</td>
+        <td><input type="radio" name="q3" value="3"></td>
+        <td><input type="radio" name="q3" value="2"></td>
+        <td><input type="radio" name="q3" value="1"></td>
+        <td><input type="radio" name="q3" value="0"></td>
+      </tr>
+      <!-- Soal 4 -->
+      <tr>
+        <td>4</td>
+        <td>Anda adalah seseorang yang unik, tidak banyak yang dapat dilakukan untuk mengubahnya.</td>
+        <td><input type="radio" name="q4" value="0"></td>
+        <td><input type="radio" name="q4" value="1"></td>
+        <td><input type="radio" name="q4" value="2"></td>
+        <td><input type="radio" name="q4" value="3"></td>
+      </tr>
+      <!-- Soal 5 -->
+      <tr>
+        <td>5</td>
+        <td>Anda akan selalu dapat mengubah diri Anda sendiri.</td>
+        <td><input type="radio" name="q5" value="3"></td>
+        <td><input type="radio" name="q5" value="2"></td>
+        <td><input type="radio" name="q5" value="1"></td>
+        <td><input type="radio" name="q5" value="0"></td>
+      </tr>
+      <!-- Soal 6 -->
+      <tr>
+        <td>6</td>
+        <td>Kemampuan dalam bidang seni dan musik dapat dipelajari oleh siapapun.</td>
+        <td><input type="radio" name="q6" value="3"></td>
+        <td><input type="radio" name="q6" value="2"></td>
+        <td><input type="radio" name="q6" value="1"></td>
+        <td><input type="radio" name="q6" value="0"></td>
+      </tr>
+      <!-- Soal 7 -->
+      <tr>
+        <td>7</td>
+        <td>Hanya sedikit orang yang benar-benar mahir dalam olahraga, Anda harus membawa bakat ini sejak lahir.</td>
+        <td><input type="radio" name="q7" value="0"></td>
+        <td><input type="radio" name="q7" value="1"></td>
+        <td><input type="radio" name="q7" value="2"></td>
+        <td><input type="radio" name="q7" value="3"></td>
+      </tr>
+      <!-- Soal 8 -->
+      <tr>
+        <td>8</td>
+        <td>Matematika lebih mudah dipelajari oleh pria atau seseorang yang berada dalam lingkungan yang menyukainya.</td>
+        <td><input type="radio" name="q8" value="0"></td>
+        <td><input type="radio" name="q8" value="1"></td>
+        <td><input type="radio" name="q8" value="2"></td>
+        <td><input type="radio" name="q8" value="3"></td>
+      </tr>
+      <!-- Soal 9 -->
+      <tr>
+        <td>9</td>
+        <td>Makin keras Anda mengerjakan sesuatu makin mahir Anda dalam hal ini.</td>
+        <td><input type="radio" name="q9" value="3"></td>
+        <td><input type="radio" name="q9" value="2"></td>
+        <td><input type="radio" name="q9" value="1"></td>
+        <td><input type="radio" name="q9" value="0"></td>
+      </tr>
+      <!-- Soal 10 -->
+      <tr>
+        <td>10</td>
+        <td>Tidak peduli tipe apapun Anda saat ini, Anda akan selalu dapat mengubahnya.</td>
+        <td><input type="radio" name="q10" value="3"></td>
+        <td><input type="radio" name="q10" value="2"></td>
+        <td><input type="radio" name="q10" value="1"></td>
+        <td><input type="radio" name="q10" value="0"></td>
+      </tr>
+      <!-- Soal 11 -->
+      <tr>
+        <td>11</td>
+        <td>Mencoba sesuatu yang baru akan sangat menyulitkan Anda sehingga Anda ingin menghindarinya.</td>
+        <td><input type="radio" name="q11" value="0"></td>
+        <td><input type="radio" name="q11" value="1"></td>
+        <td><input type="radio" name="q11" value="2"></td>
+        <td><input type="radio" name="q11" value="3"></td>
+      </tr>
+      <!-- Soal 12 -->
+      <tr>
+        <td>12</td>
+        <td>Sebagian orang baik dan pintar, sebagian lagi tidak. Tidak banyak yang dapat berubah.</td>
+        <td><input type="radio" name="q12" value="0"></td>
+        <td><input type="radio" name="q12" value="1"></td>
+        <td><input type="radio" name="q12" value="2"></td>
+        <td><input type="radio" name="q12" value="3"></td>
+      </tr>
+      <!-- Soal 13 -->
+      <tr>
+        <td>13</td>
+        <td>Saya sangat menghargai kritik dan saran dari siapapun juga terkait dengan kinerja saya saat ini.</td>
+        <td><input type="radio" name="q13" value="3"></td>
+        <td><input type="radio" name="q13" value="2"></td>
+        <td><input type="radio" name="q13" value="1"></td>
+        <td><input type="radio" name="q13" value="0"></td>
+      </tr>
+      <!-- Soal 14 -->
+      <tr>
+        <td>14</td>
+        <td>Saya kurang senang bila ada kritik dan saran dari orang lain.</td>
+        <td><input type="radio" name="q14" value="0"></td>
+        <td><input type="radio" name="q14" value="1"></td>
+        <td><input type="radio" name="q14" value="2"></td>
+         <td><input type="radio" name="q14" value="3"></td>
+      </tr>
+      <!-- Soal 15 -->
+      <tr>
+        <td>15</td>
+        <td>Semua orang yang tidak memiliki hambatan kognitif memiliki kemampuan yang sama dalam belajar.</td>
+        <td><input type="radio" name="q15" value="3"></td>
+        <td><input type="radio" name="q15" value="2"></td>
+        <td><input type="radio" name="q15" value="1"></td>
+        <td><input type="radio" name="q15" value="0"></td>
+      </tr>
+      <!-- Soal 16 -->
+      <tr>
+        <td>16</td>
+        <td>Anda bisa mempelajari sesuatu yang baru, tapi Anda tidak bisa mengubah kemampuan Anda.</td>
+        <td><input type="radio" name="q16" value="0"></td>
+        <td><input type="radio" name="q16" value="1"></td>
+        <td><input type="radio" name="q16" value="2"></td>
+        <td><input type="radio" name="q16" value="3"></td>
+      </tr>
+      <!-- Soal 17 -->
+      <tr>
+        <td>17</td>
+        <td>Anda dapat melakukan sesuatu secara berbeda, tapi sebenarnya Anda tetap tidak dapat mengubah kemampuan Anda.</td>
+        <td><input type="radio" name="q17" value="0"></td>
+        <td><input type="radio" name="q17" value="1"></td>
+        <td><input type="radio" name="q17" value="2"></td>
+        <td><input type="radio" name="q17" value="3"></td>
+      </tr>
+      <!-- Soal 18 -->
+      <tr>
+        <td>18</td>
+        <td>Semua orang pada dasarnya baik, tapi kadang-kadang membuat keputusan yang salah.</td>
+        <td><input type="radio" name="q18" value="3"></td>
+        <td><input type="radio" name="q18" value="2"></td>
+        <td><input type="radio" name="q18" value="1"></td>
+        <td><input type="radio" name="q18" value="0"></td>
+      </tr>
+      <!-- Soal 19 -->
+      <tr>
+        <td>19</td>
+        <td>Alasan terpenting mengapa Anda melakukan pekerjaan Anda adalah keinginan untuk mempelajari sesuatu yang baru.</td>
+        <td><input type="radio" name="q19" value="3"></td>
+        <td><input type="radio" name="q19" value="2"></td>
+        <td><input type="radio" name="q19" value="1"></td>
+        <td><input type="radio" name="q19" value="0"></td>
+      </tr>
+      <!-- Soal 20 -->
+      <tr>
+        <td>20</td>
+        <td>Orang yang benar-benar cerdas, tidak perlu bekerja keras.</td>
+        <td><input type="radio" name="q20" value="0"></td>
+        <td><input type="radio" name="q20" value="1"></td>
+        <td><input type="radio" name="q20" value="2"></td>
+        <td><input type="radio" name="q20" value="3"></td>
+      </tr>
+</table>
+    <button type="button" onclick="hitungSkor()">Hitung Skor</button>
+  </form>
+
+  <p class="result" id="hasil"></p>
+
+  <script>
+    function hitungSkor() {
+      let total = 0;
+      for (let i = 1; i <= 20; i++) {
+        let radios = document.getElementsByName("q" + i);
+        for (let r of radios) {
+          if (r.checked) {
+            total += parseInt(r.value);
+          }
+        }
+      }
+
+      let kategori = "";
+      if (total >= 0 && total <= 20) kategori = "F (Fixed Mindset)";
+      else if (total >= 21 && total <= 33) kategori = "FG (Cenderung Fixed)";
+      else if (total >= 34 && total <= 44) kategori = "GF (Cenderung Growth)";
+      else if (total >= 45 && total <= 60) kategori = "G (Growth Mindset)";
+
+      document.getElementById("hasil").innerText = 
+        "Grand Total: " + total + " → Kategori: " + kategori;
+    }
+  </script>
+</body>
+</html>
